@@ -1,20 +1,23 @@
 """Santal 33 at the Kitchen Table: a beginner perfume recipe.
 
 Writes one recipe text (at most 1000 characters) to /output/entry.txt.
-Version 1: the basic 100 gram formula.
+Version 2: mixing order and orris butter for the iris note.
 """
 
 import os
 
 TEXT = (
-    "Santal 33, kitchen-table version (100g): perfumer's alcohol 82g, "
-    "sandalwood oil 6g, ambroxan 3g, cedarwood oil 3g, alpha-isomethyl "
-    "ionone (iris/violet) 2.5g, cypriol (papyrus) 1.5g, cardamom oil "
-    "0.8g, violet leaf 10% dilution 0.7g, leather accord 0.3g, "
-    "dipropylene glycol 0.2g. Dissolve ambroxan in the alcohol, add "
-    "the rest, shake well. Rest dark and cool 4 weeks, shake daily "
-    "the first week, then filter. Patch test on inner elbow, wait "
-    "24h; stop if it irritates. Flammable, keep from eyes and children."
+    "Santal 33 at the Kitchen Table (100g batch): perfumer's alcohol "
+    "80g; sandalwood oil 6g; ambroxan 3.5g; cedarwood Atlas 3g; "
+    "alpha-isomethyl ionone (powdery iris/violet) 2.5g; cypriol oil "
+    "(dry papyrus) 1.5g; cardamom oil 0.8g; violet leaf absolute 10% "
+    "in DPG 1g; orris butter 0.5g; leather accord 0.2g; DPG 1g. Warm "
+    "the alcohol bottle in lukewarm water, dissolve ambroxan and "
+    "orris first. Add sandalwood, cedar, cypriol, ionone, leather; "
+    "cardamom and violet last. Shake 1 minute. Macerate dark/cool "
+    "4-6 weeks, shake daily week 1, then chill overnight and "
+    "coffee-filter. Patch test inner elbow 24h before wearing; stop "
+    "if red/itchy. Avoid eyes, broken skin; flammable."
 )
 
 
